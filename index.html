@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Management Dashboard</h1>
+
+        <!-- Dashboard Statistics -->
+        <div class="stats-container">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Age</h3>
+                <p id="averageAge">0</p>
+            </div>
+        </div>
+
+        <!-- Registration Form -->
+        <div class="form-card">
+            <h2>Student Registration Form</h2>
+
+            <form id="studentForm">
+                <input type="text" id="name" placeholder="Student Name" required>
+
+                <input type="email" id="email" placeholder="Email" required>
+
+                <input type="text" id="course" placeholder="Course" required>
+
+                <input type="number" id="age" placeholder="Age" min="1" required>
+
+                <input type="tel" id="mobile" placeholder="Mobile Number" pattern="[0-9]{10}" required>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </div>
+
+        <!-- Student Table -->
+        <div class="table-card">
+            <h2>Student Records</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Age</th>
+                        <th>Mobile</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTableBody">
+
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
